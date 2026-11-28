@@ -27,13 +27,6 @@ hospital-management-system/
 └── screenshots/
 ```
 
-## Run locally
-Just double-click `index.html`, or serve the folder:
-```
-python -m http.server 8000
-```
-then open http://localhost:8000
-
 ## Publish on GitHub Pages
 1. Create a new public repository on GitHub (for example `hospital-management-system`).
 2. Upload all files of this folder (keep `index.html` in the root of the repository).
